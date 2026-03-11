@@ -1,5 +1,5 @@
 'use client';
-
+import Image from 'next/image'
 import { useState } from 'react';
 
 export default function Home() {
@@ -160,12 +160,12 @@ export default function Home() {
                 transition: 'transform 0.2s',
                 cursor: 'pointer'
               }}>
-                <img 
+                <Image 
                   src={p.image} 
                   alt={p.nom}
+                  width={80}
+                  height={80}
                   style={{
-                    width: '80px',
-                    height: '80px',
                     borderRadius: '10px',
                     objectFit: 'cover',
                     marginRight: '16px'
@@ -266,12 +266,12 @@ export default function Home() {
                 transition: 'transform 0.2s',
                 cursor: 'pointer'
               }}>
-                <img 
+                <Image 
                   src={p.image} 
                   alt={p.nom}
+                  width={60}
+                  height={60}
                   style={{
-                    width: '60px',
-                    height: '60px',
                     borderRadius: '30px',
                     marginRight: '16px',
                     border: '3px solid #3b82f6',
